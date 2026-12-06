@@ -485,9 +485,9 @@ jsonschema-specifications==2025.9.1 \
     --hash=sha256:98802fee3a11ee76ecaca44429fda8a41bff98b00a0f2838151b113f210cc6fe \
     --hash=sha256:b540987f239e745613c7a9176f3edb72b832a4ac465cf02712288397832b5e8d
     # via jsonschema
-ken-rank==0.18.0 \
-    --hash=sha256:177490d5b3904a3b817fc21e64c088de7db9751ae3afb873f1062990328cc335 \
-    --hash=sha256:63393e337ef55495b4f3ddc361d0b84e424b7fe5d3b8309a17c8006950301719
+ken-rank==0.20.0 \
+    --hash=sha256:01a225a171dd104667a31d4ac2b95533af39bb73792821cfb7f57e0b8550d57a \
+    --hash=sha256:4e00edce0e0133a413b8485bce04b6f82dc4f7597bd61095ba86399ecbf7fb9c
     # via -r requirements-ken.in
 loguru==0.7.3 \
     --hash=sha256:19480589e77d47b8d85b2c827ad95d49bf31b0dcde16593892eb51dd18706eb6 \
@@ -1308,7 +1308,7 @@ pydantic-core==2.50.4 \
     --hash=sha256:fc04affef30be98c1f36f0c422a4061ef618fdc1dde79f5ad5458dd496fecffa \
     --hash=sha256:ffb616d8d55965839670301dc3bae3abacff560a7e137a89056058a8a9da4d96
     # via pydantic
-pyjwt==2.15.1 \
+pyjwt[crypto]==2.15.1 \
     --hash=sha256:42d59d631f7768a1028a64c7ff581a9bf7519804daf91fc5b6c56e30eec5e193 \
     --hash=sha256:4f259e80cdfb6b3fc18a7de51fd1ef9ec79652f25019bae68975ca2468a34df8
     # via mcp
@@ -1915,6 +1915,7 @@ typing-extensions==4.16.0 \
     --hash=sha256:dc983d19a509c94dba722ee6abd33940f7c05a89e243c47e907eb4db6f1a43e5
     # via
     #   anyio
+    #   httpx2
     #   huggingface-hub
     #   mcp
     #   mcp-types
@@ -1922,6 +1923,8 @@ typing-extensions==4.16.0 \
     #   opentelemetry-api
     #   pydantic
     #   pydantic-core
+    #   referencing
+    #   starlette
     #   typing-inspection
 typing-inspection==0.4.5 \
     --hash=sha256:7f16c411e7930dc79596d42ab44672a3fe5f60eb34b781a1647e7872363120c7 \
